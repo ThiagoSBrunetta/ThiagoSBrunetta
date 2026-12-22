@@ -17,6 +17,8 @@ Formação em Análise e Desenvolvimento de Sistemas (ADS), com MBA em Gestão d
 
 Os casos são reais na essência e anonimizados na forma: sem nome de empresa, sem números internos e sem identificar pessoas. O foco é mostrar como eu penso: critério, risco, evidência, causa raiz e controle preventivo.
 
+- **[`access-review-tool`](https://github.com/ThiagoSBrunetta/access-review-tool)** — ferramenta de revisão de acessos com regras de auditoria SOC 2 CC6: anexe a planilha de usuários e receba os achados por severidade, com demo visual bilíngue para testar sem instalar.
+
 ## Contato
 
 - GitHub: https://github.com/ThiagoSBrunetta
