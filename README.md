@@ -2,7 +2,7 @@
 
 **Governança, Riscos e Compliance (GRC) | Auditoria e Controles Internos | Liderança de Equipes**
 
-Sou profissional de auditoria e controles internos, com trajetória em operações distribuídas: apuração de irregularidades, investigação de fraudes, controle de acesso, auditorias de conformidade, mitigação de riscos e melhoria de processos. Também lidero equipes de campo e de operação — para mim, controle bom é controle que a operação consegue executar todos os dias, não só o que está bonito no papel.
+Sou profissional de auditoria e controles internos, com trajetória em operações distribuídas: apuração de irregularidades, investigação de fraudes, controle de acesso, auditorias de conformidade, mitigação de riscos e melhoria de processos. Também lidero equipes de campo e de operação - para mim, controle bom é controle que a operação consegue executar todos os dias, não só o que está bonito no papel.
 
 Formação em Análise e Desenvolvimento de Sistemas (ADS), com MBA em Gestão de Serviços de Segurança. Essa base me ajuda a conversar com times técnicos e a enxergar onde um processo, um sistema ou uma ferramenta deixam de cobrir o risco.
 
